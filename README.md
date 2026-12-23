@@ -20,7 +20,7 @@ transformar ideias em interfaces funcionais e intuitivas.
 - 🎓 Formação em Desenvolvimento Full Stack
 - 📚 Estudando React, Angular e TypeScript
 - 🌎 Rio de Janeiro, Brasil
-- 🇺🇸 Estudando inglês
+- 📖 Estudando inglês
 - 💼 Em busca da minha primeira oportunidade em tecnologia
 - 🚀 Desenvolvendo projetos para aprimorar meus conhecimentos
 
